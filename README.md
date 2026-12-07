@@ -1,5 +1,7 @@
 # Тёплые лапы
 
+**Живая ссылка:** https://liza0364babitskaya-star.github.io/teplye-lapy/
+
 Сайт приюта для собак, кошек, попугаев, енотов и выдр. Тёплый бумажный дизайн, терракота, шалфей, крупная антиква и настоящие фотографии животных.
 
 ## Что внутри
@@ -32,7 +34,7 @@ python -m http.server 8000
 5. Через 1–2 минуты сайт откроется по адресу:
 
 ```text
-https://<username>.github.io/<repository>/
+https://liza0364babitskaya-star.github.io/teplye-lapy/
 ```
 
 Если репозиторий называется `<username>.github.io`, адрес будет `https://<username>.github.io/`.
