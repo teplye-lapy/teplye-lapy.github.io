@@ -1,0 +1,11 @@
+{
+  "name": "ТЁПЛЫЕ ЛАПЫ — Animal Shelter Design",
+  "id": "8239471056123847560",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}
