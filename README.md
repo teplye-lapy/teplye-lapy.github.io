@@ -43,6 +43,8 @@ https://liza0364babitskaya-star.github.io/teplye-lapy/
 
 ## Figma
 
+Скачать плагин одним архивом: [figma-plugin.zip](figma-plugin.zip).
+
 Инструкция — в `figma-plugin/README.md`. Плагин создаёт обложку, foundations, components, desktop- и mobile-экраны. Все фотографии встроены, интернет не нужен.
 
 ## Важно
