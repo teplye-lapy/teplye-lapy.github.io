@@ -9,7 +9,7 @@
   --paper: #fffdf8;
   --ink: #2c241e;
   --ink-soft: #5f5248;
-  --muted: #8a7a6c;
+  --muted: #75665a;
   --terra: #c96b4b;
   --terra-deep: #a94f33;
   --terra-soft: #f3d9cd;
@@ -173,11 +173,11 @@ h3 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.25; }
 .btn:hover .icon-arrow { transform: translateX(3px); }
 
 .btn-primary {
-  background: var(--terra);
+  background: #b05a3c;
   color: #fff;
   box-shadow: 0 16px 30px -16px rgba(169, 79, 51, .75);
 }
-.btn-primary:hover { background: var(--terra-deep); }
+.btn-primary:hover { background: #97472c; }
 
 .btn-dark { background: var(--ink); color: var(--cream); }
 .btn-dark:hover { background: #40342c; }
