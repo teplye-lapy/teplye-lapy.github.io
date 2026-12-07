@@ -1,6 +1,6 @@
 # Тёплые лапы
 
-**Короткая ссылка на сайт:** https://is.gd/teplyelapy
+**Сайт:** https://teplye-lapy.github.io/
 
 Сайт приюта для собак, кошек, попугаев, енотов и выдр. Тёплый бумажный дизайн, терракота, шалфей, крупная антиква и настоящие фотографии животных.
 
@@ -33,7 +33,7 @@ python -m http.server 8000
 4. Выберите `main` и папку `/ (root)`, сохраните.
 5. Через 1–2 минуты сайт откроется по адресу:
 
-Технический адрес Pages выдаёт GitHub в настройках репозитория. Для публикации используйте короткую ссылку выше.
+Сайт опубликован по адресу **https://teplye-lapy.github.io/**.
 
 Если репозиторий называется `<username>.github.io`, адрес будет `https://<username>.github.io/`.
 
@@ -41,7 +41,7 @@ python -m http.server 8000
 
 ## Figma
 
-Скачать плагин одним архивом: [figma-plugin.zip](figma-plugin.zip) или [короткая ссылка](https://is.gd/teplyelapyfigma).
+Скачать плагин одним архивом: [figma-plugin.zip](https://teplye-lapy.github.io/figma-plugin.zip).
 
 Инструкция — в `figma-plugin/README.md`. Плагин создаёт обложку, foundations, components, desktop- и mobile-экраны. Все фотографии встроены, интернет не нужен.
 
